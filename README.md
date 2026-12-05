@@ -119,22 +119,10 @@ The command hashes the password and creates or promotes the matching account. It
 - [Screenshot checklist](./docs/screenshot-checklist.md)
 - [Suggested milestone commits](./docs/milestone-commits.md)
 
-## Screenshots
-
-Add reviewed project screenshots under `docs/screenshots/` and link them here:
-
-| Screen | Screenshot |
-|---|---|
-| Home and event discovery | _Add `docs/screenshots/home.png`_ |
-| Event details and live seat map | _Add `docs/screenshots/event-details.png`_ |
-| Confirmed QR e-ticket | _Add `docs/screenshots/e-ticket.png`_ |
-| Organizer analytics | _Add `docs/screenshots/organizer-dashboard.png`_ |
-| Admin user management | _Add `docs/screenshots/admin-dashboard.png`_ |
 
 ## Live links
 
-- **Client:** _Add the deployed Vercel URL_
-- **API:** _Add the deployed Render URL_
-- **API health:** _Add the Render URL followed by `/health`_
+- **Client:** _https://ticket-pop.vercel.app_
+- **API:** _	https://ticketpop-api.onrender.com_
+- **API health:** _https://ticketpop-api.onrender.com/health_
 
-Do not publish environment files, access tokens, database credentials, or real user information.
